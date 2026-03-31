@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 18px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+li {
+    list-style-type: none;
+    cursor:pointer 
+}
+
+header {
+    width:100%;
+    height:70px;
+    display:flex;
+    padding: 20px 60px;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.363);
+}
+
+header h1 {
+    font-size: 35px;
+    cursor:pointer;
+}
+
+header ul {
+  height: 100%;
+  width: 45%;
+  display: flex;
+  justify-content: space-between;
+}
+
+header div {
+    width:30%;
+    height:100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.SearchBar {
+    width:80%;
+    height:100%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aliceblue;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.SearchBar input {
+  width: 80%;
+  height: 100%;
+  border: none;
+  outline: none;
+  padding-left: 5px;
+  background: none;
+}
+
+
+.SearchBar h2 {
+  width: 20%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: aqua;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.Cart {
+     width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+    border-radius: 5px;
+    cursor: pointer;   
+} 
+
+section {
+  width: 100%;
+  display: flex;
+  padding: 0px 50px;
+}
+
+.Middlebaby {
+  width: 50%;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.Middlebaby h1 {
+  width: 20%;
+  font-size: small;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+  background-color: bisque;
+  color: orange;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Middlebaby h2 {
+  font-size: 40px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: rgb(254, 174, 187);
+}
+
+.Middlebaby h3 {
+  width: 60%;
+  font-size:40px;
+  font-family: 'Times New Roman', Times, serif;
+  color: rgba(101, 101, 240, 0.611);
+}
+.BabyPicture {
+	width:100%;
+	height:90vh;
+	background-color:red;
+	
+
+}
+
+.Aboutsec {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.Aboutsec h1 {
+  font-size: 30px;
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;  
+  margin-bottom: 30px;
+}
+
+.Aboutsec h2 {
+  font-size: 20px;
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;  
+  margin-bottom: 30px;
+}
+
+.Aboutsec h3 {
+  font-size: 20px;
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;  
+  margin-bottom: 30px;
+}
+
+
+.Aboutsec h4 {
+  font-size: 20px;
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;  
+  margin-bottom: 30px;
+}
+
+
+
+.Aboutsec h5 {
+  font-size: 20px;
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;  
+  margin-bottom: 30px;
+}
+
+.Aboutsec h6 {
+  font-size: 20px;
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;  
+  margin-bottom: 30px;
+}
+
+footer {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: space-around;
+}
+
+footer div {
+  height: 100vh;
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  padding-left: 45px;
+} 
+
+.Jomi h1 {
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hhhhhh h2 {
+  font-size: 25px;
+  font-family:Arial, Helvetica, sans-serif ;
+}
+
+.sam h3 {
+  font-size: 25px;
+  font-family:Arial, Helvetica, sans-serif ;
+}
+
+.zzz h4 {
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.Jomi ul li  {
+  cursor: none;
+  list-style-type: disc;
+  
+}
+
+.hhhhhh ul li {
+  cursor: none;
+  list-style-type: disc;
+}
+
+.sam ul li {
+  cursor: none;
+  list-style-type: disc;
+}
+
+.zzz ul li {
+  cursor: none;
+  list-style-type: disc;
+}
+
+
+
